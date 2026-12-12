@@ -1,0 +1,5 @@
+Grid-scale battery storage has become a cornerstone of modern renewable energy networks as solar and wind generation expand rapidly. Because sunlight and wind output vary with weather and time of day, utility operators rely on lithium-iron-phosphate and emerging sodium-ion battery installations to absorb midday surpluses and discharge power during evening peak demand.
+
+Recent declines in battery pack costs and faster grid-interconnection software have enabled multi-hour storage facilities to replace aging gas peaker plants in several regions. Automated energy management systems forecast regional load curves every fifteen minutes to balance frequency stability and minimize curtailment of clean electricity.
+
+Looking ahead, researchers are pairing short-duration lithium batteries with long-duration thermal and iron-air storage to support multi-day weather events. Diversified storage portfolios reduce grid volatility while lowering total system emissions.
